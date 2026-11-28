@@ -12,7 +12,7 @@
   <header><img src="icon.png" alt=""><a href="./">Rosace</a>
     <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
   <h1>Privacy Policy</h1>
-  <p class="small">Effective November 14, 2026</p>
+  <p class="small">Effective November 27, 2026</p>
 
   <p>Rosace is a desktop app that helps creators turn long videos into short clips, schedule them, and follow how they perform. This policy explains what information Rosace uses and how.</p>
 
@@ -20,11 +20,11 @@
   <ul>
     <li><b>Your videos and clips.</b> Rosace processes the videos you add on your own computer to find moments and make clips.</li>
     <li><b>Transcripts.</b> To choose the best moments and write captions, Rosace sends the text transcript of a video to Anthropic's Claude AI service. The video itself is not sent.</li>
-    <li><b>Connected social accounts.</b> If you connect YouTube, Instagram or TikTok, Rosace reads your own account's basic profile (such as your username), your follower count, and your public posts with their counts of views, likes, comments, shares and saves. This access is read-only, except that Rosace can upload to YouTube the clips you confirm (see YouTube API Services below).</li>
+    <li><b>Connected social accounts.</b> If you connect YouTube, Instagram or TikTok, Rosace reads your own account's basic profile (such as your username), your follower count, and your public posts with their counts of views, likes, comments, shares and saves. Rosace also posts to these accounts the clips you approve: Shorts to YouTube, videos to TikTok and Reels to Instagram. It never posts anything you have not approved.</li>
   </ul>
 
   <h2>How it is used</h2>
-  <p>Rosace uses this information only to show you your own statistics and to help you create and schedule your own clips. Rosace does not use it for advertising, and does not sell, rent or share it with anyone.</p>
+  <p>Rosace uses this information only to show you your own statistics and to help you create, schedule and post your own clips. Rosace does not use it for advertising, and does not sell, rent or share it with anyone.</p>
 
   <h2>Where it is stored</h2>
   <p>Your clips, statistics and settings are stored on your own computer. The sign-ins for connected accounts are kept in your computer's secure keychain. Rosace has no server that stores your data.</p>
@@ -39,13 +39,26 @@
     <li>Deleting Rosace and its data folder removes everything it stored on your computer.</li>
   </ul>
 
+  <h2 id="tiktok">TikTok</h2>
+  <ul>
+    <li><b>What Rosace accesses:</b> your TikTok profile (display name, avatar, follower count) and your list of videos with their view, like, comment and share counts (user.info and video.list), and permission to post the videos you approve (video.publish).</li>
+    <li><b>Posting:</b> before each post you choose who can see it, whether comments, Duet and Stitch are allowed, and whether it is promotional or branded content. Rosace posts only after you confirm.</li>
+    <li><b>Disconnecting:</b> disconnecting TikTok in Rosace's Settings deletes the sign-in. You can also remove Rosace in TikTok under Settings and privacy, Security, Manage app permissions.</li>
+  </ul>
+
+  <h2 id="instagram">Instagram</h2>
+  <ul>
+    <li><b>What Rosace accesses:</b> through Facebook Login for Business, the Instagram professional account you choose and the Facebook Page linked to it: the account's username, follower count and Reels with their views, likes, comments, shares and saves (instagram_basic, instagram_manage_insights, pages_show_list, pages_read_engagement, business_management), and permission to publish the Reels you approve (instagram_content_publish).</li>
+    <li><b>Disconnecting:</b> disconnecting Instagram in Rosace's Settings removes Rosace's permissions and deletes the sign-in. You can also remove Rosace in Facebook under Settings, Business integrations.</li>
+  </ul>
+
   <h2 id="youtube">YouTube API Services</h2>
   <p>Rosace uses YouTube API Services. By connecting YouTube in Rosace, you agree to be bound by the
     <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your information is described in the
     <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   <ul>
-    <li><b>What Rosace accesses:</b> your channel's name and subscriber count, your list of videos with their views, likes, comments, shares and watch time, and your daily subscriber gains and losses (through the YouTube Data API and the YouTube Analytics API). When you confirm an upload, Rosace uploads that clip to your channel.</li>
-    <li><b>How it's used:</b> only to show your own statistics in Rosace's Growth tab and to upload and schedule the clips you approve. Rosace does not sell YouTube data, share it with anyone, or use it for advertising.</li>
+    <li><b>What Rosace accesses:</b> your channel's name and subscriber count, your list of videos with their views, likes, comments, shares and watch time, and your daily subscriber gains and losses (through the YouTube Data API and the YouTube Analytics API). When you approve a clip, Rosace uploads it to your channel. If you use the comments inbox, Rosace reads the comments on your own videos and posts the replies you write.</li>
+    <li><b>How it's used:</b> only to show your own statistics in Rosace's Growth tab, to upload and schedule the clips you approve, and to show and answer comments on your own videos. Rosace does not sell YouTube data, share it with anyone, or use it for advertising.</li>
     <li><b>How it's stored:</b> on your own computer. Rosace refreshes it from YouTube every few hours while it runs. Your Google sign-in is kept in your computer's secure keychain.</li>
     <li><b>Disconnecting and deletion:</b> disconnecting YouTube in Rosace's Settings deletes the sign-in and the YouTube data Rosace read from YouTube. You can also revoke Rosace's access at any time on your
       <a href="https://security.google.com/settings/security/permissions">Google Account security settings page</a>, and Rosace then stops reading your YouTube data.</li>
