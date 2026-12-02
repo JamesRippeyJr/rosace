@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0d0d0f">
 <meta property="og:title" content="Rosace — One video. Every platform.">
 <meta property="og:description" content="Turn one long video into a week of Shorts, TikToks and Reels, posted for you.">
-<meta property="og:image" content="https://jamesrippeyjr.github.io/rosace/icon.png">
+<meta property="og:image" content="https://getrosace.com/icon.png">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -34,7 +34,7 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="icon.png" alt="">Rosace</a>
     <nav class="links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#control">Privacy</a></nav>
-    <a class="btn primary sm" href="https://github.com/JamesRippeyJr/rosace/issues/new?title=Early%20access%20request&amp;body=Tell%20us%20about%20your%20channel%20and%20what%20you%20make.">Get early access</a>
+    <a class="btn primary sm" href="#join">Get early access</a>
   </div>
 </header>
 
@@ -44,7 +44,7 @@
     <h1>One video.<br><span>Every platform.</span></h1>
     <p class="lead">Every long video is hiding a dozen shorts that could find your next thousand fans. Rosace finds them, polishes them and posts them, so your channel grows while you keep creating.</p>
     <div class="ctas">
-      <a class="btn primary" href="https://github.com/JamesRippeyJr/rosace/issues/new?title=Early%20access%20request&amp;body=Tell%20us%20about%20your%20channel%20and%20what%20you%20make.">Request early access</a>
+      <a class="btn primary" href="#join">Request early access</a>
       <a class="btn ghost" href="#how">See how it works</a>
     </div>
 
@@ -146,10 +146,12 @@
           <div class="kicker">For invited testers</div>
           <h2>Download Rosace</h2>
           <p>If you've been invited to test Rosace, get the latest tester build here. It's an early version: posting isn't switched on yet, so you'll save your clips and post them yourself for now.</p>
-          <a class="btn primary" href="https://drive.google.com/open?id=1kXo50UOaUIvMNkTTbdnQXoshk7q7jejT" target="_blank" rel="noopener"><svg><use href="#i-down"/></svg>Download for Mac</a>
+          <p class="phone-only phone-note">Rosace runs on a Mac, so it can't be installed on this device. Send yourself this page and download it on your Mac.</p>
+          <a class="btn primary mac-only" href="https://drive.google.com/open?id=1kXo50UOaUIvMNkTTbdnQXoshk7q7jejT" target="_blank" rel="noopener"><svg><use href="#i-down"/></svg>Download for Mac</a>
+          <button class="btn primary phone-only" type="button" id="sendtomac"><svg><use href="#i-send"/></svg>Send to my Mac</button>
           <p class="note">Tester build · Apple Silicon (M1 or newer) · macOS 14 or later · 184 MB</p>
         </div>
-        <ol class="dl-steps">
+        <ol class="dl-steps mac-only">
           <li><b>Download</b><span>Google Drive says it can't scan a file this big. Click Download anyway.</span></li>
           <li><b>Install</b><span>Double-click Rosace.zip to unzip it. Open Rosace.dmg and drag Rosace into Applications.</span></li>
           <li><b>Open it once</b><span>macOS will say it can't check the app. Go to System Settings, then Privacy &amp; Security, and click Open Anyway.</span></li>
@@ -159,15 +161,30 @@
     </div>
   </section>
 
-  <div class="wrap">
+  <div class="wrap" id="join">
     <div class="final">
       <h2>Make one video work everywhere.</h2>
       <p>Rosace is opening to creators in stages. Tell us about your channel and we'll get you set up.</p>
-      <a class="btn primary" href="https://github.com/JamesRippeyJr/rosace/issues/new?title=Early%20access%20request&amp;body=Tell%20us%20about%20your%20channel%20and%20what%20you%20make.">Request early access</a>
-      <p class="note">macOS · Works with YouTube, TikTok and Instagram</p>
+      <form class="join" id="joinform" data-endpoint="https://formspree.io/f/xljbqkag" novalidate>
+        <label class="field"><span>Email</span>
+          <input type="email" name="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com"></label>
+        <label class="field"><span>Your channel <em>optional</em></span>
+          <input type="text" name="channel" autocomplete="url" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="youtube.com/@yourchannel"></label>
+        <fieldset class="plats"><legend>Where you post</legend>
+          <label><input type="checkbox" name="platforms" value="YouTube"><span><i class="yt"></i>YouTube</span></label>
+          <label><input type="checkbox" name="platforms" value="TikTok"><span><i class="tt"></i>TikTok</span></label>
+          <label><input type="checkbox" name="platforms" value="Instagram"><span><i class="ig"></i>Instagram</span></label>
+        </fieldset>
+        <input type="text" name="website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn primary" type="submit">Request early access</button>
+        <p class="formmsg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="note">macOS · Works with YouTube, TikTok and Instagram · We'll only use your email to set you up.</p>
     </div>
   </div>
+  <a class="btn primary stickycta" href="#join" aria-hidden="true" tabindex="-1">Get early access</a>
 </main>
+<script src="site.js"></script>
 
 <footer>
   <div class="wrap">
