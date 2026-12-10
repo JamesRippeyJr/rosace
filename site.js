@@ -63,3 +63,13 @@
     new IntersectionObserver(function (es) { es.forEach(function (x) { seen.join = x.isIntersecting; }); update(); }).observe(join);
   }
 })();
+
+// Pricing: Monthly / Yearly switch.
+(() => {
+  const plans = document.querySelector('.plans[data-term]');
+  const buttons = document.querySelectorAll('.term [data-term]');
+  buttons.forEach(b => b.addEventListener('click', () => {
+    plans.dataset.term = b.dataset.term;
+    buttons.forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+  }));
+})();

@@ -132,10 +132,17 @@
       <div class="kicker">Pricing</div>
       <h2>One subscription. Every platform.</h2>
       <p class="center">Your first video is free. After that, pick the plan that fits how often you post. Cancel anytime.</p>
-      <div class="plans">
+      <div class="term" role="group" aria-label="Billing">
+        <button type="button" data-term="month" aria-pressed="false">Monthly</button>
+        <button type="button" data-term="year" class="on" aria-pressed="true">Yearly <span class="save">2 months free</span></button>
+      </div>
+      <div class="plans" data-term="year">
         <div class="plan">
           <h3>Creator</h3>
-          <div class="price"><b>$29</b><span>/ month</span></div>
+          <div class="price monthly"><b>$29</b><span>/ month</span></div>
+          <div class="price yearly"><b>$290</b><span>/ year</span></div>
+          <p class="saving yearly">Save $58 a year: two months free.</p>
+          <p class="saving monthly">Or $290 a year and get two months free.</p>
           <p class="for">For creators posting a few long videos a week.</p>
           <ul>
             <li><b>20 videos</b> a month turned into clips</li>
@@ -146,7 +153,10 @@
         <div class="plan pro">
           <span class="tag">Most videos</span>
           <h3>Pro</h3>
-          <div class="price"><b>$49</b><span>/ month</span></div>
+          <div class="price monthly"><b>$49</b><span>/ month</span></div>
+          <div class="price yearly"><b>$490</b><span>/ year</span></div>
+          <p class="saving yearly">Save $98 a year: two months free.</p>
+          <p class="saving monthly">Or $490 a year and get two months free.</p>
           <p class="for">For daily uploaders, streamers and people running several channels.</p>
           <ul>
             <li><b>50 videos</b> a month turned into clips</li>
@@ -155,7 +165,7 @@
           </ul>
         </div>
       </div>
-      <p class="note center">Subscribe inside the Rosace app. Payments are handled by Stripe, which adds any sales tax at checkout. Unused videos don't roll over. <a href="terms.html#subscriptions">Subscription terms</a></p>
+      <p class="note center">Subscribe inside the Rosace app, monthly or yearly. Yearly plans still get their videos every month. Payments are handled by Stripe, which adds any sales tax at checkout. Unused videos don't roll over. <a href="terms.html#subscriptions">Subscription terms</a></p>
     </div>
   </section>
 
