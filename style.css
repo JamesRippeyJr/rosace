@@ -221,3 +221,19 @@ button.btn svg { width: 18px; height: 18px; }
   .ctas .btn { min-height: 48px; }
   footer .wrap a { padding: 8px 0; }
 }
+
+/* Pricing */
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 380px)); gap: 16px; justify-content: center; margin-top: 48px; }
+.plan { position: relative; border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); padding: 30px 28px; }
+.plan.pro { border-color: rgba(255, 69, 81, .45); background: radial-gradient(130% 160% at 0% 0%, rgba(198, 0, 0, .18), transparent 60%), var(--surface); }
+.plan h3 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
+.plan .price { margin: 10px 0 6px; display: flex; align-items: baseline; gap: 6px; }
+.plan .price b { font-size: 44px; letter-spacing: -.03em; line-height: 1; }
+.plan .price span { color: var(--muted); font-size: 15px; }
+.plan .for { color: var(--muted); font-size: 15px; margin: 0 0 18px; }
+.plan ul { margin: 0; padding: 0; list-style: none; }
+.plan li { position: relative; padding: 7px 0 7px 26px; font-size: 15.5px; color: var(--soft); border-top: 1px solid var(--line); }
+.plan li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 10px; height: 6px; border-left: 2px solid var(--rose); border-bottom: 2px solid var(--rose); transform: rotate(-45deg); }
+.plan .tag { position: absolute; top: -12px; right: 22px; padding: 3px 12px; border-radius: 99px; background: linear-gradient(180deg, var(--red-1), var(--red-2)); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.note.center { text-align: center; max-width: 640px; margin: 24px auto 0; }
+@media (max-width: 900px) { .plans { grid-template-columns: 1fr; } }
