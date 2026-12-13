@@ -18,7 +18,7 @@
 </header>
 <main class="doc">
   <h1>Privacy Policy</h1>
-  <p class="small">Effective December 2, 2026</p>
+  <p class="small">Effective December 13, 2026</p>
 
   <p>Rosace is a desktop app that helps creators turn long videos into short clips, schedule them, and follow how they perform. This policy explains what information Rosace uses and how.</p>
 
@@ -35,10 +35,19 @@
   <p>Rosace uses this information only to show you your own statistics and to help you create, schedule and post your own clips. Rosace does not use it for advertising, and does not sell or rent it. It is shared only with the service providers described here, and only to provide the features you use.</p>
 
   <h2>Where it is stored</h2>
-  <p>Your clips, statistics and settings are stored on your own computer. The sign-ins for connected accounts are kept in your computer's secure keychain. Rosace has no server that stores your data.</p>
+  <p><b>On your computer.</b> Your videos, clips, statistics and settings are stored on your own computer. Your full-length videos are never uploaded to Rosace. Your YouTube sign-in is kept in your computer's secure keychain.</p>
+  <p><b>On Rosace's server.</b> Some features use Rosace's server, so clips can be posted while your Mac is off:</p>
+  <ul>
+    <li><b>Sign-ins.</b> If you connect Instagram or TikTok for posting through Rosace's server, the server stores that sign-in in encrypted form, with the account's name and the address of its profile picture.</li>
+    <li><b>Clips you schedule.</b> Rosace uploads the finished clip, its cover picture, its caption, your posting choices and its posting time. The clip and cover are deleted from the server after they are posted. If a post fails or is missed, they are kept for up to 7 days after its posting time so you can try again. Rosace keeps a record of the post, including its caption, time and result.</li>
+    <li><b>AI requests.</b> Text sent to Claude, described above, passes through Rosace's server. The server does not save what was sent. It keeps Claude's answer only until shortly after your Mac collects it.</li>
+    <li><b>Shared calendars.</b> If you share a posting calendar with other people, the server stores the calendar name you use, and the captions, times and small pictures of your scheduled posts, so the others can see them.</li>
+    <li><b>Your copy of Rosace.</b> The server keeps basic details about each copy of Rosace, such as the name of the Mac user account, the Mac's model, its macOS and Rosace versions, and how much of its monthly allowance it has used.</li>
+  </ul>
+  <p>When you disconnect an account, its sign-in is deleted from the server. Encrypted copies of sign-ins and records of posts can remain in our backups until those are replaced, usually after about 30 days.</p>
 
   <h2>Services Rosace works with</h2>
-  <p>When you use those features, Rosace communicates with YouTube (Google), Instagram (Meta), TikTok, Anthropic, and the scheduling service you have connected. Each handles data under its own privacy policy.</p>
+  <p>When you use those features, Rosace communicates with YouTube (Google), Instagram (Meta), TikTok, Anthropic, and the scheduling service you have connected. Cloudflare carries the connection between the Rosace app and Rosace's server. Each handles data under its own privacy policy.</p>
 
   <h2>Your choices</h2>
   <ul>
@@ -74,13 +83,13 @@
   </ul>
 
   <h2 id="data-deletion">Deleting your data</h2>
-  <p>Rosace keeps your data on your own computer, so you can delete all of it yourself at any time:</p>
+  <p>You can delete your data at any time:</p>
   <ol>
     <li>In Rosace, open Settings, then Connections, and choose Disconnect for YouTube, TikTok or Instagram. Rosace deletes that account's saved sign-in and the data it read from it. For Instagram, Rosace also removes its permissions from your Facebook account.</li>
     <li>To remove Rosace's access from Facebook and Instagram yourself, go to Facebook Settings, then Business integrations (or Apps and websites), select Rosace and choose Remove.</li>
     <li>To delete everything Rosace stored, quit Rosace and delete the app and its data folder, <code>~/.spiffy-hub</code>, from your Mac.</li>
   </ol>
-  <p>Rosace has no server that keeps copies of your account data, so nothing else needs to be deleted. If you have questions, contact us through <a href="https://github.com/JamesRippeyJr/rosace/issues">this site's GitHub page</a>.</p>
+  <p>Disconnect your accounts in Rosace before you delete the app, so their sign-ins are also deleted from Rosace's server. To have other information on Rosace's server deleted, such as records of your posts, email <a href="mailto:dev@getrosace.com">dev@getrosace.com</a>. If you have questions, contact us there or through <a href="https://github.com/JamesRippeyJr/rosace/issues">this site's GitHub page</a>.</p>
 
   <h2>Early access requests on this website</h2>
   <p>If you request early access on getrosace.com, we receive the email address, channel link and platforms you enter. The form is handled by Formspree, which passes your request on to us by email under its own privacy policy. We use it only to contact you about access to Rosace, never for advertising, and we delete it if you ask.</p>
