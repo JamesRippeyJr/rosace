@@ -245,3 +245,20 @@ button.btn svg { width: 18px; height: 18px; }
 .plan .saving { margin: 0 0 6px; font-size: 14px; font-weight: 600; color: var(--ok); }
 .plan .saving.monthly { color: var(--muted); font-weight: 500; }
 .plans[data-term="year"] .monthly, .plans[data-term="month"] .yearly { display: none; }
+
+/* Hero: the apps Rosace replaces, pixelated and tossed in a pile, with Rosace glowing on top of them. */
+.onestead { margin: 32px auto 22px; }
+.apps { --tile: 88px; position: relative; width: calc(var(--tile) * 4); height: calc(var(--tile) * 2.55); margin: 0 auto; }
+.apps > img { position: absolute; left: 50%; top: calc(var(--tile) * 1.2); width: var(--tile); height: var(--tile); margin: calc(var(--tile) / -2); border-radius: 23%; image-rendering: pixelated; filter: saturate(.8) brightness(.82); box-shadow: 0 0 0 1px rgba(255, 255, 255, .16), 0 10px 24px rgba(0, 0, 0, .65); transform: translate(calc(var(--tile) * var(--x)), calc(var(--tile) * var(--y))) rotate(var(--r)); }
+.apps > img:nth-child(1) { --x: -.86; --y: -.02; --r: -34deg; }
+.apps > img:nth-child(2) { --x: -.52; --y: .6; --r: -14deg; z-index: 1; }
+.apps > img:nth-child(3) { --x: .8; --y: .42; --r: 27deg; }
+.apps > img:nth-child(4) { --x: .5; --y: -.52; --r: 11deg; z-index: 1; }
+.apps .over { position: absolute; z-index: 2; left: 50%; top: calc(var(--tile) * 1.2); width: calc(var(--tile) * 1.8); height: calc(var(--tile) * 1.8); transform: translate(-50%, -50%); }
+.apps .over::before { content: ""; position: absolute; inset: -42%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 69, 81, .7), rgba(198, 0, 0, .26) 55%, transparent); animation: appglow 3.6s ease-in-out infinite; }
+.apps .over img { position: relative; display: block; width: 100%; height: 100%; border-radius: 23%; filter: drop-shadow(0 0 16px rgba(255, 69, 81, .75)) drop-shadow(0 14px 22px rgba(0, 0, 0, .75)); }
+.onestead p { position: relative; margin: 20px 0 0; font-size: 17px; color: var(--soft); }
+.onestead p b { color: var(--text); white-space: nowrap; }
+@keyframes appglow { 50% { opacity: .65; transform: scale(.93); } }
+@media (prefers-reduced-motion: reduce) { .apps .over::before { animation: none; } }
+@media (max-width: 600px) { .apps { --tile: 68px; } .onestead p { margin-top: 18px; font-size: 16px; } }
